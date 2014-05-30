@@ -1,1 +1,4 @@
-Welcome to the codjo-pom wiki!
+{excerpt}Super POM AGF{excerpt}
+
+## Changelog
+
