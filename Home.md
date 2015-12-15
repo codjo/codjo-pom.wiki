@@ -1,4 +1,4 @@
-{excerpt}Super POM AGF{excerpt}
+Super POM AGF
 
 ## Changelog
 
